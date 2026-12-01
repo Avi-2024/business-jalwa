@@ -580,31 +580,16 @@
       "https://raw.githubusercontent.com/Avi-2024/business-jalwa/main/assets/approved/2026-11-30-post-034/slide-05.jpg"
     ],
     "manual_approved": true,
-    "instagram_media_id": null,
-    "instagram_permalink": null,
-    "instagram_username": null,
-    "verified_at": null,
-    "media_type": null,
-    "media_product_type": null,
-    "instagram_attempt": {
-      "signature": "[[\"https://raw.githubusercontent.com/Avi-2024/business-jalwa/main/assets/approved/2026-11-30-post-034/slide-01.jpg\",\"https://raw.githubusercontent.com/Avi-2024/business-jalwa/main/assets/approved/2026-11-30-post-034/slide-02.jpg\",\"https://raw.githubusercontent.com/Avi-2024/business-jalwa/main/assets/approved/2026-11-30-post-034/slide-03.jpg\",\"https://raw.githubusercontent.com/Avi-2024/business-jalwa/main/assets/approved/2026-11-30-post-034/slide-04.jpg\",\"https://raw.githubusercontent.com/Avi-2024/business-jalwa/main/assets/approved/2026-11-30-post-034/slide-05.jpg\"],\"Discount dene se pehle margin samjho 🏷️\\n\\nExample: ₹500 price aur ₹300 variable cost par contribution ₹200 hai. 10% discount ke baad ₹450 price aur ₹150 contribution bachta hai, agar cost same rahe.\\n\\nOffer ka goal clear karo, duration aur terms likho, phir orders ke saath contribution aur returns bhi dekho. Har discount useful nahi hota.\\n\\nAap offer ka result kis metric se check karte ho?\\n\\n#BusinessJalwa #DiscountStrategy #PricingBasics #BusinessInHinglish\"]",
-      "started_at": "2026-12-01T02:56:40.452Z",
-      "child_ids": [
-        "17875209414680530",
-        "17875209432680530",
-        "17875209450680530",
-        "17875209468680530",
-        "17875209489680530"
-      ],
-      "creation_id": "17875209603680530",
-      "publish_requested_at": "2026-12-01T02:58:05.298Z",
-      "publish_failed_at": "2026-12-01T02:58:05.528Z",
-      "publish_error": {
-        "code": 9007,
-        "subcode": 2207027,
-        "message": "Media ID is not available (type=OAuthException, code=9007, subcode=2207027)"
-      }
-    }
+    "instagram_media_id": "18113650784191791",
+    "instagram_permalink": "https://www.instagram.com/p/DgY9cvqEQ7B/",
+    "instagram_username": "business.jalwa",
+    "verified_at": "2026-12-01T03:06:05.827Z",
+    "media_type": "CAROUSEL_ALBUM",
+    "media_product_type": "FEED",
+    "published_at": "2026-12-01T03:06:05.554Z",
+    "facebook_post_id": "1439082832616704_122115670719520525",
+    "facebook_page_id": "1439082832616704",
+    "facebook_posted_at": "2026-12-01T03:06:17.595Z"
   },
   {
     "id": "supplier-planning-035",
